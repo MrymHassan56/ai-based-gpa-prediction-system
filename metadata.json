@@ -1,0 +1,6 @@
+{
+  "name": "AI Based GPA Prediction System",
+  "description": "Cross-platform AI-powered academic early-warning and GPA prediction workspace featuring supervised ML models, interactive 3D trajectory analytics, advisor intervention tools, and admin model lifecycle management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
